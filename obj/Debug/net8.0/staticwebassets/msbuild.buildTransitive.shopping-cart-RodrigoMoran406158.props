@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\shopping-cart-RodrigoMoran406158.props" />
+</Project>

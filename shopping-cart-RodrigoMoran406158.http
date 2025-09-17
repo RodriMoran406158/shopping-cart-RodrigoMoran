@@ -1,0 +1,6 @@
+@shopping_cart_RodrigoMoran406158_HostAddress = http://localhost:5113
+
+GET {{shopping_cart_RodrigoMoran406158_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

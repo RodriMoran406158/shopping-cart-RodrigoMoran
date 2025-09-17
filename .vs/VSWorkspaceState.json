@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Domain",
+    "\\Mapping",
+    "\\Migrations",
+    "\\Repositories",
+    "\\Services",
+    "\\Services\\Auth",
+    "\\Services\\Users"
+  ],
+  "SelectedNode": "\\bin",
+  "PreviewInSolutionExplorer": false
+}
